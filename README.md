@@ -1,11 +1,54 @@
+![짝꿍 사천성](images/cover.jpg)
+
 # 짝꿍 사천성
 
-같은 그림 패 둘을 이어서 없애는 안드로이드 퍼즐 게임입니다.
+같은 그림 패 둘을 선으로 이어 없애는 안드로이드 퍼즐 게임입니다. 다섯 마을, 45판을 여행하며 별을 모으고 내 마을을 꾸밉니다.
 
-**[안드로이드 앱 받기](https://github.com/jaeilnet/jjakkung-sacheon/releases/latest/download/jjakkung-sacheon.apk)**
+## **[안드로이드 앱 받기](https://github.com/jaeilnet/jjakkung-sacheon/releases/latest/download/jjakkung-sacheon.apk)**
 
 1. 위 링크를 눌러 파일을 받습니다.
 2. 받은 파일을 엽니다. 휴대폰이 물어보면 이 브라우저의 앱 설치를 허용합니다.
 3. 다음 버전부터는 게임 안에서 업데이트할 수 있습니다.
 
 아직 시험판입니다. 아이폰에서는 설치할 수 없습니다.
+
+## 게임 방법
+
+<img src="images/play.jpg" width="240" alt="벚꽃 마을 배경에서 그림 패를 이어 2콤보를 낸 화면">
+
+- 같은 그림 패 둘을 차례로 누르면 선으로 이어져 사라집니다.
+- 선은 두 번까지만 꺾일 수 있고, 다른 패를 지나갈 수 없습니다.
+- 시간 안에 모두 없애면 성공입니다. 빨리 깰수록 별을 많이 받습니다.
+- 막히면 섞기, 힌트, 자석을 씁니다. 자석은 한 쌍을 바로 없앱니다.
+
+## 다섯 마을, 45판
+
+마을마다 9판이 있고, 마지막 판에서는 대장과 겨룹니다.
+
+| 꽃길 마을 | 단풍 숲 | 눈꽃 마을 |
+|:---:|:---:|:---:|
+| <img src="images/map-1.jpg" width="220" alt="꽃길 마을 지도"> | <img src="images/map-2.jpg" width="220" alt="단풍 숲 지도"> | <img src="images/map-3.jpg" width="220" alt="눈꽃 마을 지도"> |
+| 1~9판 | 10~18판 | 19~27판 |
+
+| 햇살 바닷가 | 별빛 마을 |
+|:---:|:---:|
+| <img src="images/map-4.jpg" width="220" alt="햇살 바닷가 지도"> | <img src="images/map-5.jpg" width="220" alt="별빛 마을 지도"> |
+| 28~36판 | 37~45판 |
+
+## 마을마다 새로운 규칙
+
+| 덩굴 | 눈 | 내려오는 패 |
+|:---:|:---:|:---:|
+| <img src="images/rule-vine.jpg" width="220" alt="덩굴에 묶인 패가 있는 판"> | <img src="images/rule-snow.jpg" width="220" alt="눈에 덮인 패가 있는 판"> | <img src="images/rule-fall.jpg" width="220" alt="패가 아래로 내려오는 판"> |
+| 묶인 패는 바로 옆 패를 없애면 풀립니다. | 바로 옆 패를 없애면 눈이 녹아 그림이 보입니다. | 짝을 없애면 위에 있던 패가 내려옵니다. |
+
+별빛 마을에서는 이 규칙들이 섞여 나옵니다.
+
+## 더 즐길 거리
+
+| 내 마을 | 아이템전 | 심해 젤리 테마 |
+|:---:|:---:|:---:|
+| <img src="images/my-village.jpg" width="220" alt="별로 꾸민 내 마을"> | <img src="images/battle.jpg" width="220" alt="아이템전 안내 창"> | <img src="images/theme-sea.jpg" width="220" alt="젤리 친구들이 그려진 바닷속 판"> |
+| 모은 별로 집, 나무, 연못, 꽃밭을 놓습니다. | 컴퓨터 상대보다 먼저 없애면 이깁니다. 3콤보마다 아이템을 얻습니다. | 테마를 바꾸면 패와 배경이 함께 바뀝니다. |
+
+날마다 바뀌는 오늘의 판, 출석 선물, 별 상자도 있습니다.
